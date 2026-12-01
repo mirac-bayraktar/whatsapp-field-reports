@@ -1,0 +1,51 @@
+11/18/26, 7:00 AM - Messages and calls are end-to-end encrypted. No one outside of this chat, not even WhatsApp, can read or listen to them.
+11/18/26, 7:02 AM - Dana Ruiz: Morning team. Today: WO-24017 Maple Grove Dental (HVAC PM), WO-24019 Copperfield Hotel (generator test), WO-24023 Riverside Auto Body (panel inspection), WO-24026 Summit Ridge Apts (water heater)
+11/18/26, 7:48 AM - Alex Morgan: Arrived on site WO-24017 Maple Grove Dental
+11/18/26, 8:15 AM - Alex Morgan: IMG-20261118-WA0001.jpg (file attached)
+WO-24017 rooftop unit before cleaning, coil very dirty
+11/18/26, 8:40 AM - Jordan Lee: Starting WO-24019 at Copperfield, generator load test
+11/18/26, 9:05 AM - Chris Taylor: WO-24023 panel inspection started
+11/18/26, 9:32 AM - Chris Taylor: IMG-20261118-WA0002.jpg (file attached)
+WO-24023 hot spot on breaker 14, 68°C
+11/18/26, 9:35 AM - Chris Taylor: Need 1x 20A breaker for WO-24023, can someone bring one from the warehouse?
+11/18/26, 9:50 AM - Dana Ruiz: Sam can pick it up on the way. Sam?
+11/18/26, 9:52 AM - Sam Bailey: On it, will bring the breaker by 11
+11/18/26, 10:20 AM - Alex Morgan: IMG-20261118-WA0003.jpg (file attached)
+After cleaning
+11/18/26, 10:24 AM - Alex Morgan: WO-24017 completed. Filters replaced, coils cleaned, belts OK. Moving to next site
+11/18/26, 10:58 AM - Jordan Lee: WO-24019 generator test passed, 45 min at 80% load. Done
+11/18/26, 11:10 AM - Sam Bailey: Breaker delivered to Chris
+11/18/26, 11:41 AM - Chris Taylor: IMG-20261118-WA0004.jpg (file attached)
+Breaker 14 replaced
+11/18/26, 11:45 AM - Chris Taylor: WO-24023 thermal scan OK after replacement. Completed
+11/18/26, 1:15 PM - Sam Bailey: Arrived WO-24026 Summit Ridge Apartments
+11/18/26, 1:40 PM - Sam Bailey: IMG-20261118-WA0005.jpg (file attached)
+WO-24026 water leak under the heater, relief valve corroded
+11/18/26, 1:42 PM - Sam Bailey: WO-24026 problem: relief valve leaking and the shutoff is seized.
+Need a 3/4 in ball valve.
+Water is off for building B until fixed
+11/18/26, 2:05 PM - Dana Ruiz: Ordered, arrives tomorrow 8am. Please make the area safe and tag it out
+11/18/26, 2:20 PM - Sam Bailey: Area tagged out, warning sign placed (safety)
+11/18/26, 3:30 PM - Jordan Lee: <Media omitted>
+11/18/26, 4:45 PM - Dana Ruiz: Thanks all. Tomorrow 8am start, WO-24026 first thing
+11/19/26, 7:55 AM - Sam Bailey: Back at WO-24026, valve arrived
+11/19/26, 8:30 AM - Alex Morgan: Arrived WO-24031 Lakeside Bakery, walk-in cooler alarm
+11/19/26, 9:10 AM - Sam Bailey: IMG-20261119-WA0001.jpg (file attached)
+WO-24026 new ball valve installed
+11/19/26, 9:12 AM - Sam Bailey: WO-24026 fixed, water restored to building B. Completed
+11/19/26, 9:45 AM - Alex Morgan: IMG-20261119-WA0002.jpg (file attached)
+WO-24031 compressor contactor burnt, replacing it
+11/19/26, 10:30 AM - Alex Morgan: WO-24031 cooler back at 36F, done
+11/19/26, 11:00 AM - Jordan Lee: WO-24034 Bluewater Fitness exhaust fan very noisy, bearing worn. Need a 6205-2RS bearing, ordering
+11/19/26, 11:02 AM - Jordan Lee: IMG-20261119-WA0003.jpg (file attached)
+WO-24034 bearing
+11/19/26, 2:15 PM - Chris Taylor: Near miss at WO-24036: ladder slipped on wet floor, nobody hurt. Added a spotter
+11/19/26, 3:00 PM - Chris Taylor: WO-24036 Oakwood Senior Living fire alarm panel test done, all zones OK. Completed
+11/20/26, 8:05 AM - Jordan Lee: WO-24034 bearing arrived, starting
+11/20/26, 9:20 AM - Jordan Lee: IMG-20261120-WA0001.jpg (file attached)
+WO-24034 new bearing, fan quiet now
+11/20/26, 9:22 AM - Jordan Lee: WO-24034 completed
+11/20/26, 10:10 AM - Chris Taylor: WO-24039 Pinecrest Elementary, no access to the boiler room, waiting for the custodian
+11/20/26, 11:30 AM - Chris Taylor: WO-24039 got access, boiler inspection started
+11/20/26, 1:50 PM - Chris Taylor: WO-24039 inspection completed, report to follow
+11/20/26, 4:30 PM - Dana Ruiz: Great week team, thank you

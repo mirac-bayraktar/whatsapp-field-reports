@@ -1,0 +1,17 @@
+{
+  "job_pattern": "\\b(?:WO|JOB|TKT|SITE)[-\\s]?\\d{3,6}\\b",
+  "inherit_job_minutes": 180,
+  "categories": {
+    "Safety": ["safety", "unsafe", "hazard", "injury", "injured", "hurt", "near miss", "ppe", "lockout", "lock out", "tagged out", "tag out", "fire risk",
+               "güvenlik", "tehlike", "yaralı", "kaza", "ramak kala", "kilitleme"],
+    "Issue": ["issue", "problem", "fault", "faulty", "leak", "leaking", "broken", "burnt", "burned", "noisy", "worn", "hot spot", "damaged", "failed", "no access", "can't access", "cannot", "waiting", "delay", "delayed", "error", "alarm active",
+              "arıza", "sorun", "problem", "sızıntı", "kaçak", "kırık", "yanık", "bekliyoruz", "gecikme", "erişim yok"],
+    "Material": ["need", "needs", "parts", "part number", "order", "ordering", "ordered", "material", "spare", "out of stock",
+                 "malzeme", "lazım", "gerekli", "sipariş", "yedek parça", "stok yok"],
+    "Completed": ["completed", "complete", "done", "finished", "fixed", "resolved", "closed", "passed", "back in service", "restored",
+                  "tamamlandı", "bitti", "bitirdik", "çözüldü", "kapatıldı", "devreye alındı"],
+    "Started": ["arrived", "on site", "starting", "started", "begin", "began", "back at", "en route",
+                "başladım", "başladık", "ulaştım", "geldim", "sahadayım", "yoldayım"]
+  },
+  "priority": ["Safety", "Issue", "Material", "Completed", "Started"]
+}
