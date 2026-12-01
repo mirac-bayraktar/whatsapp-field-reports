@@ -61,4 +61,4 @@ All sample data (crew, customers, job numbers, photos) is fictional.
 
 ---
 
-Want your team's chat turned into reports automatically? **[Upwork profile link]**
+Want your team's chat turned into reports automatically? **[Upwork profile](https://www.upwork.com/freelancers/miracautomation)**
